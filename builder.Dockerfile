@@ -1,4 +1,5 @@
-# CI builder image for Plus/4 projects: ACME assembler + make, so the
+# CI builder image for Plus/4 projects: ACME assembler, cc1541 (writes the
+# .d64 of a disk release) + make, so the
 # pipeline's build step does not run apt-get on every run. The VICE
 # emulator (xplus4) is a local-dev tool only and is intentionally not included.
 #
@@ -13,7 +14,7 @@
 FROM debian:stable-slim
 
 RUN apt-get update \
- && apt-get install -y --no-install-recommends make acme zip curl ca-certificates \
+ && apt-get install -y --no-install-recommends make acme cc1541 zip curl ca-certificates \
  && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /workspace
