@@ -12,7 +12,7 @@ load address (`$1001`) and the TED registers differ.
   marker (`platform: plus4`): the full pipeline (version → build → package → artifact → publish) is served by the update server's Woodpecker
   configuration extension — preview it with
   `curl "https://teletypegames.org/build/config?platform=plus4"`.
-- `metadata.json` (written by New Game, not kept here) — catalog metadata; the `version` field drives
+- `we.metadata.json` (written by New Game, not kept here) — catalog metadata; the `version` field drives
   the pipeline's version step, the rest (`name`, `title`, `author`, `desc`, `site`,
   `repo`, `license`) is what `WarpEngine::Platforms::Plus4::Service` writes into
   the DB (`site` becomes the "Source Code", `repo` the "Repository"
@@ -25,7 +25,7 @@ load address (`$1001`) and the TED registers differ.
   copies from this repo: the Makefile, the VS Code tasks and `hello/main.asm` as
   `main.asm`, so a new project builds (`make build`, or the served pipeline's
   `acme -f cbm -o <name>.prg main.asm`) and runs (`make run`, xplus4) right away.
-  The toolbox writes the marker, `metadata.json` and `README.md` itself.
+  The toolbox writes the marker, `we.metadata.json` and `README.md` itself.
 
 ## Dev container
 
@@ -53,7 +53,7 @@ checks a project against it. `check` assembles the program; the web version is t
 
 1. Copy `example-makefile.make` to `Makefile`, set `PROJECT` (and
    `TARGET` if the .prg name differs from `$(PROJECT).prg`).
-2. Create `metadata.json` (the keys above) and fill it in;
+2. Create `we.metadata.json` (the keys above) and fill it in;
    `name` must match `PROJECT`.
 3. Create `.woodpecker.yaml` with the line `platform: plus4` (a one-line marker — the
    pipeline itself is served by the update server; add `name:` when the
