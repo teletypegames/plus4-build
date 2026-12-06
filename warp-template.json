@@ -2,7 +2,8 @@
   "files": {
     "example-makefile.make": "Makefile",
     "example-tasks.json": ".vscode/tasks.json",
-    "hello/main.asm": "main.asm"
+    "hello/main.asm": "main.asm",
+    "example-claude.md": "CLAUDE.md"
   },
   "devcontainer": {
     "files": {

@@ -21,6 +21,8 @@ load address (`$1001`) and the TED registers differ.
   `warpengine` tasks (`build`, `clean`, `rebuild`, and `run (VICE)` in a local
   `xplus4`).
 - `hello/main.asm` — a Hello World: clears the screen and prints `HELLO WORLD`.
+- `example-claude.md` → `CLAUDE.md` — the instructions a new project gives Claude:
+  keep personal and private information out of the repository.
 - `warp-template.json` — what *WarpEngine: New Game* in the WarpEngine Toolbox
   copies from this repo: the Makefile, the VS Code tasks and `hello/main.asm` as
   `main.asm`, so a new project builds (`make build`, or the served pipeline's
