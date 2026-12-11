@@ -16,7 +16,8 @@ load address (`$1001`) and the TED registers differ.
   the pipeline's version step, the rest (`name`, `title`, `author`, `desc`, `site`,
   `repo`, `license`) is what `WarpEngine::Platforms::Plus4::Service` writes into
   the DB (`site` becomes the "Source Code", `repo` the "Repository"
-  external link).
+  external link). `tags` holds the catalog's named tags (`{ "origin": "original", "content": "ai_assisted" }`
+  on teletypegames.org; a tag left out keeps its catalog value).
 - `example-tasks.json` — VS Code `.vscode/tasks.json`: the make targets as
   `warpengine` tasks (`build`, `clean`, `rebuild`, and `run (VICE)` in a local
   `xplus4`).
